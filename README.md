@@ -1,4 +1,8 @@
 ## Building docker image
+Running directly from the built docker image:
+```
+docker run jekyll
+```
 ### Development with docker-compose
 ```
 vagrant up
